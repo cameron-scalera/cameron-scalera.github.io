@@ -29,7 +29,7 @@ I conduct empirical research in environmental and energy economics. I have proje
 
 ::::::: paper
 ::: paper-title
-"[Large-Load Electricity Customers and Spillovers on Household Prices: Evidence from U.S. Data Centers](https://cepr.org/publications/dp21854)," with Valentina Bosetti and Filippo Pecci; CEPR Discussion Paper DP2185, 2026
+"[Large-Load Electricity Customers and Spillovers on Household Prices: Evidence from U.S. Data Centers](https://cepr.org/publications/dp21854){target="_blank"}," with Valentina Bosetti and Filippo Pecci; CEPR Discussion Paper DP2185, 2026
 :::
 
 ::::: paper-body
@@ -62,7 +62,7 @@ Elections" (Masters Thesis)
 
 ::::::: paper
 ::: paper-title
-"[The Census Environmental Impacts Frame](https://www.journals.uchicago.edu/doi/10.1086/741737)," with John Voorheris, Jonathan Colmer, Eva Lyubich, Kendall Houghton, Jennifer Withrow, and Manry Munro; *Review of Environmental Economics and Policy*, 2026
+"[The Census Environmental Impacts Frame](https://www.journals.uchicago.edu/doi/10.1086/741737){target="_blank"}," with John Voorheris, Jonathan Colmer, Eva Lyubich, Kendall Houghton, Jennifer Withrow, and Manry Munro; *Review of Environmental Economics and Policy*, 2026
 :::
 
 ::::: paper-body
@@ -78,7 +78,7 @@ Research in environmental economics often relies on aggregated place-based data,
 
 ::::::: paper
 ::: paper-title
-"[The Public-Use Gridded Environmental Impacts Frame](https://www.journals.uchicago.edu/doi/10.1086/742010)," with John Voorheris, Jonathan Colmer, Eva Lyubich, Kendall Houghton, Jennifer Withrow, and Manry Munro; *Review of Environmental Economics and Policy*, 2026
+"[The Public-Use Gridded Environmental Impacts Frame](https://www.journals.uchicago.edu/doi/10.1086/742010){target="_blank"}," with John Voorheris, Jonathan Colmer, Eva Lyubich, Kendall Houghton, Jennifer Withrow, and Manry Munro; *Review of Environmental Economics and Policy*, 2026
 :::
 
 ::::: paper-body
