@@ -81,9 +81,11 @@ ul.task-list li input[type="checkbox"] {
 <div class="header-name">
 <p>Cameron Scalera</p>
 </div>
-<p>TESING: I am a PhD student in Sustainable Development in the School of International and Public Affairs (SIPA) at Columbia University in New York. I am also a Special Sworn Status (SSS) researcher with the U.S. Census Bureau, a graduate student researcher with the Environmental Inequality Lab, and a visiting research associate at the RFF-CMCC European Institute on Economics and the Environment.</p>
+<div class="bio">
+<p>I am a PhD student in Sustainable Development in the School of International and Public Affairs (SIPA) at Columbia University in New York. I am also a Special Sworn Status (SSS) researcher with the U.S. Census Bureau, a graduate student researcher with the Environmental Inequality Lab, and a visiting research associate at the RFF-CMCC European Institute on Economics and the Environment.</p>
 <p>I conduct empirical research in environmental and energy economics. I have projects related to workplace extreme heat, waste pollution, and electricity markets. Prior to the PhD, I worked for two years at the Center for Economic Studies (CES) within the U.S. Census Bureau. There, I collaborated with the Environmental Inequality Lab to build a microdata infrastructure for studying the socioeconomic distribution of environmental exposure, such as to extreme heat and wildfire smoke. I earned a BA in Economics and French from the University of Virginia.</p>
-<p><a href="PLACEHOLDER_CV_LINK">CV</a></p>
+</div>
+<p><span class="bio"><a href="files/Scalera_CV.pdf" target="_blank">CV</a></span></p>
 <section id="research" class="level2">
 <h2 class="anchored" data-anchor-id="research">Research</h2>
 <section id="working-papers" class="level3">
@@ -222,7 +224,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/cameron-scalera\.github\.io\/");
+        var filterRegex = new RegExp("https:\/\/cameron-scalera\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
