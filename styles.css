@@ -1,6 +1,13 @@
+/* to publish new version, enter this in the Terminal:
+
+publish
+
+*/
+
 /* ============================================
    Page background
    ============================================ */
+
 body {
   background-color: #fdfcf9;
   color: #1a1a1a;
@@ -97,6 +104,11 @@ h2::after {
 
 .paper-abstract {
   flex: 1;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.bio {
   font-size: 0.85rem;
   line-height: 1.55;
 }
