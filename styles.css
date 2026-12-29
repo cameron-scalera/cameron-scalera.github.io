@@ -8,6 +8,13 @@ publish
    Page background
    ============================================ */
 
+main.content,
+#quarto-document-content {
+  max-width: 1150px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 body {
   background-color: #fdfcf9;
   color: #1a1a1a;
@@ -162,4 +169,8 @@ h2::after {
     flex: 1 1 auto;
     width: 100%;
   }
+}
+
+.paper-tall .paper-body {
+  max-width: 940px;
 }
