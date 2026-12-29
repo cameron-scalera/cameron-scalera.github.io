@@ -108,6 +108,37 @@ h2::after {
   line-height: 1.55;
 }
 
+.paper-media {
+  font-size: 0.85rem;
+  line-height: 1.55;
+  margin-bottom: 0.5rem;
+}
+
+.paper-media p {
+  margin-bottom: 0.25rem;
+}
+
+.paper-media a {
+  color: #1a1a1a;
+  text-decoration: underline;
+}
+
+.paper-note {
+  font-size: 0.85rem;
+  line-height: 1.55;
+  margin-top: 0.9rem;
+  margin-bottom: 1.1rem;
+}
+
+.paper-note ul {
+  margin-bottom: 0;
+}
+
+.paper-note a {
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
 .bio {
   font-size: 0.85rem;
   line-height: 1.55;
